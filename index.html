@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Piyali Saha | YCSAS Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2 class="logo">Piyali</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home -->
+<section id="home" class="section hero">
+    <h1>Hello, I'm <span>Piyali Rani Saha</span></h1>
+    <p>Intern at YCSAS | Web Development Learner</p>
+    <button onclick="scrollToSection('contact')">Contact Me</button>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate learner interested in Web Development.
+        I joined the YCSAS Internship to improve my practical skills
+        in HTML, CSS, and JavaScript and to build real-world projects.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<!-- Internship -->
+<section id="internship" class="section highlight">
+    <h2>YCSAS Internship</h2>
+    <p><b>Internship Name:</b> YCSAS Web Development Internship</p>
+    <p><b>Topics Learned:</b></p>
+    <ul>
+        <li>HTML page structure</li>
+        <li>CSS styling and layouts</li>
+        <li>JavaScript interactivity</li>
+        <li>Responsive web design</li>
+    </ul>
+    <p><b>Experience Gained:</b> Built interactive and responsive websites.</p>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">Personal Portfolio Website</div>
+        <div class="card">Form Validation Project</div>
+        <div class="card">JavaScript Interactive Page</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section highlight">
+    <h2>Contact Me</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p>
+</section>
+
+<footer>
+    <p>© 2026 Piyali Saha | YCSAS Internship</p>
+</footer>
+
+</body>
+</html>
